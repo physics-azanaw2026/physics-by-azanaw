@@ -1,0 +1,139 @@
+PHYSICS BY AZANAW — V2.1 STAGE 3
+OFFLINE CACHE IMPLEMENTATION AND TEST REPORT
+
+STATUS
+Stage 3 source implementation completed.
+Node.js mock simulation tests: 5 of 5 passed.
+Android APK build: NOT YET RUN.
+Samsung Android 12 runtime test: NOT YET RUN.
+Actual WebView offline behavior: NOT YET VERIFIED.
+
+IMPLEMENTATION
+1. Added Grade 10 Unit 1 and Unit 2 lesson pages to the offline pre-cache list.
+2. Updated the cache namespace to physics-by-azanaw-v21-shell-stage3.
+3. Restricted old-cache cleanup to designated V2.1 caches.
+4. Changed cache lookup to use the active Stage 3 cache.
+5. Made successful response cache writes part of the fetch event lifetime.
+6. Retained index.html as the offline navigation fallback.
+7. Preserved both earlier service-worker versions as separate backups.
+
+REQUIRED PRE-CACHE FILES
+- index.html
+- manifest.json
+- icons/icon-192.png
+- icons/icon-512.png
+- grade10-unit1.html
+- grade10-unit2.html
+
+All six files were confirmed present.
+
+MOCK SIMULATION RESULTS
+PASS: install pre-caches all six required files.
+PASS: install requests immediate activation.
+PASS: activation cleanup is restricted to designated V2.1 caches.
+PASS: cached Grade 10 lesson is retrievable.
+PASS: offline navigation falls back to index.html.
+
+ALL FIVE STAGE 3 SIMULATION TESTS PASSED.
+
+IMPORTANT TEST LIMITATIONS
+These tests use a Node.js mock environment. They do not reproduce the complete browser Service Worker lifecycle, Android WebViewAssetLoader behavior, real network requests, or airplane-mode behavior on the target phone. They are not Android runtime tests.
+
+SOURCE AND BACKUP SHA-256
+Active Stage 3 service-worker.js:
+184cd0b8ad94fa4af998a93056f6a8a77ac0e9791085e1412ce9ee5063553e37
+
+Original Stage 2 service-worker backup:
+5164949e7e69494e2d308dc5e4b84dd9061b43f664a7b496cd5dce84f0dba454
+
+Stage 3 pre-refinement service-worker backup:
+297baecd11e93a6416b84cfc10b63db5817c96b921964d04017450dcbc2d52d5
+
+NEXT VERIFICATION TASKS
+1. Review the final source and test files.
+2. Run final static checks and Git whitespace checks.
+3. Build the debug APK through GitHub Actions.
+4. Install the separate V2.1 debug APK on the Samsung Android 12 phone.
+5. Test online navigation, Grade 10 lessons, offline navigation, cache updates, and recovery after restarting the app.
+6. Record actual device results separately from mock simulation results.
+
+PRESERVATION
+The original application and protected baseline must remain unchanged.
+No APK build, Git commit, GitHub push, or device installation is claimed by this report.
+
+------------------------------------------------------------
+STAGE 3 ADDITIONAL WORK — NAVIGATION SECURITY HARDENING
+Date: 20 November 2026
+
+STATUS
+Navigation-hardening source changes completed.
+Navigation policy simulations: 8 of 8 passed.
+Combined Stage 3 regression tests: all passed.
+Java compilation: NOT YET RUN.
+Android APK build: NOT YET RUN.
+Samsung Android 12 runtime test: NOT YET RUN.
+
+IMPLEMENTATION
+1. Added isTrustedAppUri() to MainActivity.java.
+2. Internal navigation now requires HTTPS.
+3. Requires the exact app asset hostname.
+4. Allows only the default HTTPS port or port 443.
+5. Rejects embedded username and password information.
+6. Requires the internal asset path to begin with /assets/.
+7. Applied corresponding origin, username, password and path
+   checks to dynamically clicked JavaScript links.
+8. Preserved the original Java source as a separate backup.
+
+NAVIGATION SIMULATION RESULTS
+PASS: Trusted HTTPS application asset URL.
+PASS: Explicit HTTPS port 443.
+PASS: HTTP rejected.
+PASS: Untrusted hostname rejected.
+PASS: Unexpected port rejected.
+PASS: Path outside /assets/ rejected.
+PASS: URL containing username rejected.
+PASS: URL containing username and password rejected.
+
+ALL EIGHT NAVIGATION POLICY SIMULATIONS PASSED.
+
+COMBINED REGRESSION RESULTS
+Navigation test syntax check: PASS.
+Service-worker test syntax check: PASS.
+Navigation policy simulations: 8 of 8 PASS.
+Offline-cache simulations: 5 of 5 PASS.
+
+SOURCE AND BACKUP SHA-256
+Updated MainActivity.java:
+a72538589b058b3da194c748043a60728d3a7fa8638b4065e00b1753a8ab8900
+
+Original MainActivity backup:
+57ae1f9e6ebc27fb23a0de16b5e6a8d683a8516a2a86ae4cddb995c8f61ca49f
+
+Backup location:
+android-app/BACKUPS_V2.1_STAGE3/
+MainActivity-before-navigation-hardening.java
+
+TEST FILE
+tests/navigation-security-stage3-test.js
+
+TEST LIMITATIONS
+Navigation tests inspect source restrictions and simulate URL
+policy using Node.js. They do not execute Android Uri or WebView
+classes and do not establish successful Java compilation.
+Actual external-link handling and internal navigation require
+Android WebView runtime verification.
+
+PRESERVATION
+The original MainActivity.java backup remains unchanged.
+The existing Stage 3 offline-cache implementation and its
+previous backups remain preserved.
+No APK build, Git commit, GitHub push or device installation
+is claimed by this additional report.
+
+NEXT TASKS
+1. Review final Java and test source.
+2. Update the Stage 3 source-hash register.
+3. Run final static and whitespace checks.
+4. Arrange a cloud APK build.
+5. Test the separate V2.1 APK on the Samsung Android 12 phone.
+------------------------------------------------------------

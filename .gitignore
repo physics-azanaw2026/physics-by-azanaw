@@ -1,0 +1,34 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.env
+.env.*
+!.env.example
+secrets/
+**/secrets/
+*.jks
+*.keystore
+key.properties
+*.tmp
+*.log
+
+# Additional local editor and temporary files
+*.swp
+*.bak
+*~
+
+# Historical backups: preserve locally, exclude from GitHub
+/BACKUPS/
+/android-app/BACKUPS_V2.1_STAGE2/
+/android-app/BACKUPS_V2.1_STAGE3/
+
+# Local Git ignore-file backup
+/.gitignore.before-backup-exclusions
+
+# Local workflow template; active workflow is under .github/workflows/
+/GITHUB_ACTIONS_WORKFLOW_TO_ADD.yml
+
+/android-app/BACKUPS_V2.1_SECURITY/

@@ -1,0 +1,29 @@
+PHYSICS BY AZANAW / AZIE PHYSICS — V2.1
+የStage 2 ሪፖርት፦ የአካባቢያዊ የትምህርት መረጃ Backup/Restore
+
+የተጨመረው
+- “My Learning Data & Privacy” የሚል ክፍል ከዋናው የትምህርት ክፍል በፊት ተጨምሯል።
+- የተጠናቀቁ ዩኒቶች እና የQuiz ውጤቶች ከlocalStorage ወደ JSON ማውጣት ይቻላል።
+- Interface language, translation language እና translation mode ምርጫዎች በbackup ውስጥ ይካተታሉ።
+- የbackup ጽሑፍ ማዘጋጀት፣ copy ማድረግ እና በኋላ መመለስ ይቻላል።
+- Restore የschema/app መለያንና የውሂብ ቅርጽን ይፈትሻል፣ ከመቀየሩ በፊት ፈቃድ ይጠይቃል።
+
+የግላዊነት ወሰን
+- የbackup መረጃ በዚህ መሣሪያ ላይ ብቻ ይሠራል። ወደ server አይላክም።
+- የcloud sync፣ የተማሪ መለያ ወይም የteacher/admin dashboard ከዚህ ተግባር ጋር አልተጨመረም።
+
+በዚህ የZIP ስሪት ላይ የተካሄዱ ምርመራዎች
+- የዋና HTML ውስጥ ያሉ 4 inline JavaScript blocks: Node.js syntax PASS (4/4)።
+- Service worker JavaScript syntax: Node.js PASS።
+- Backup export/copy/restore: mock DOM/localStorage ሙከራ PASS።
+- AndroidManifest XML parse: PASS።
+- ZIP integrity (`unzip -t`): PASS።
+
+ገና ያልተረጋገጡ
+- Android Gradle build / APK፦ ገና አልተሠራም።
+- Java/Android compilation፦ ገና አልተካሄደም።
+- Samsung Android 12 runtime፦ ገና አልተፈተሸም።
+- WebView service-worker runtime እና በስልክ ላይ offline cache፦ ማረጋገጫ ይፈልጋሉ።
+
+ማስጠንቀቂያ
+ይህ የምንጭ ኮድ candidate ነው፤ የተገነባ APK ወይም የተፈተሸ የመጨረሻ ልቀት አይደለም። የተጫነውን የቀድሞ APK አትሰርዙ።

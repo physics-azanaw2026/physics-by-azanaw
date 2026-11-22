@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.physicsbyazanaw.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.physicsbyazanaw.app'
+        minSdk 23
+        targetSdk 36
+        versionCode 5
+        versionName '1.0.4'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        debug {
+            // Install V2.1 development APK beside the protected production app.
+            applicationIdSuffix '.v21'
+            versionNameSuffix '-v2.1-dev'
+        }
+        release {
+            minifyEnabled false
+            // A release build must be signed with the owner's private signing key.
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.16.0'
+    implementation 'androidx.webkit:webkit:1.15.0'
+}

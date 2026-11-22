@@ -1,0 +1,30 @@
+Physics by Azanaw V2.1 — Stage 3 service-worker SHA-256 records
+
+Active:
+184cd0b8ad94fa4af998a93056f6a8a77ac0e9791085e1412ce9ee5063553e37  android-app/app/src/main/assets/www/service-worker.js
+
+Original Stage 2 backup:
+5164949e7e69494e2d308dc5e4b84dd9061b43f664a7b496cd5dce84f0dba454  android-app/BACKUPS_V2.1_STAGE2/service-worker-before-grade10-cache-fix.js
+
+Stage 3 pre-refinement backup:
+297baecd11e93a6416b84cfc10b63db5817c96b921964d04017450dcbc2d52d5  android-app/BACKUPS_V2.1_STAGE2/service-worker-stage3-before-fetch-refinement.js
+
+------------------------------------------------------------
+STAGE 3 NAVIGATION SECURITY HARDENING — SHA-256
+
+Updated active MainActivity.java:
+a72538589b058b3da194c748043a60728d3a7fa8638b4065e00b1753a8ab8900
+
+Original MainActivity.java backup:
+57ae1f9e6ebc27fb23a0de16b5e6a8d683a8516a2a86ae4cddb995c8f61ca49f
+
+Backup file:
+android-app/BACKUPS_V2.1_STAGE3/MainActivity-before-navigation-hardening.java
+
+Navigation regression test:
+tests/navigation-security-stage3-test.js
+
+------------------------------------------------------------
+
+Navigation regression test SHA-256:
+fef0218d38d5c74761874f87d94e5e501954afd4d7ca06140aa2d6d48e5766bb  tests/navigation-security-stage3-test.js

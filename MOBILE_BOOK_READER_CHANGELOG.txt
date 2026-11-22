@@ -1,0 +1,22 @@
+Physics by Azanaw — Mobile Book Reader Candidate v1.2
+Date: 2026-10-25
+
+Changes made to the isolated source candidate only:
+1. Added Amharic Previous Page / Next Page controls for narrow phone screens.
+2. Added accessible page count and disabled states at the beginning/end.
+3. Added left/right swipe navigation on the lesson area for touch screens.
+4. Grouped top-level lesson blocks into readable pages without deleting or rewriting lesson text.
+5. Kept wide-screen content flowing normally; retained the existing two-column wide-landscape layout.
+6. Added a backup of the pre-reader index in BACKUPS/.
+
+Checks completed:
+- All three inline JavaScript blocks in the main HTML pass `node --check`.
+- Original existing lesson source is retained in this candidate; no lesson paragraphs were intentionally rewritten by this change.
+- ZIP integrity is checked after packaging.
+
+Not yet completed:
+- Real Samsung Galaxy A02s Chrome/WebView visual test.
+- Verify touch/swipe behavior in Android WebView and ensure each lesson's top-level structure produces natural page breaks.
+- Build the APK with GitHub Actions, install over the existing app, and regression-test every feature.
+
+This is a source ZIP, not an APK. Do not delete the installed app or earlier backups.

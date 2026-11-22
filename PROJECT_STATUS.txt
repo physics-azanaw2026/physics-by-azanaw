@@ -1,0 +1,100 @@
+PHYSICS BY AZANAW — INTEGRATED ANDROID SOURCE CANDIDATE v2
+Prepared: 2026-10-23
+
+WHAT IS INCLUDED
+- Preserves the existing Android WebView/Gradle app structure and core navigation/features.
+- Keeps the combined Grade 9–12 expanded review draft as the main app.
+- Replaces Grade 9 Unit 2–7 lesson functions with the latest identified standalone unit implementations from the organized review package.
+- Adds the corresponding unit-specific visual styles without replacing the app's global styles.
+- Adds accessible companion links for Grade 10 Unit 1 (Vector Quantities with full FBD solutions) and Unit 2 (Uniformly Accelerated Motion), with return-to-app links.
+- Retains Grade 10–12 combined review-draft content: Grade 10 (6 units), Grade 11 (7 units), Grade 12 (5 units).
+- Increments Android version to 1.0.1 / versionCode 2 for this candidate.
+- Includes BACKUPS/index-before-grade9-integration.html as an easy rollback copy of the prior candidate index (kept outside Android assets so it is not packaged into the APK).
+
+NOT YET A FINAL RELEASE
+- This is source, not an APK. It has not been pushed to GitHub, built by Actions, installed, or tested on the owner's Samsung phone.
+- Grade 10–12 combined content remains a review draft. Teacher verification against the exact textbooks, numerical/formula review, translation completeness, image licensing, and phone QA are still pending.
+- Grade 9 Unit 1 is retained from the existing combined candidate; Units 2–7 use the latest separate identified drafts.
+- Enhanced Grade 10 Units 1–2 are accessible as companion pages from their unit cards; they are not merged word-for-word into the combined draft.
+- Keep the current installed app and all earlier source ZIPs as backups. Do not uninstall or overwrite the installed app until build signature compatibility and phone testing are confirmed.
+
+Earlier Grade 10–12 content drafts and detailed revision documents are preserved in the sibling organized review package under Review_References/. They are reference-only and have not been merged into the app pending textbook and teacher verification.
+
+
+ORGANIZED CANDIDATE v1.1 CHECK (2026-10-25)
+- Main HTML hash matches SOURCE_HASH.txt.
+- Inline JavaScript syntax checks passed for main app and Grade 10 companion pages.
+- Workflow trigger path and SDK build-tools request aligned in this package.
+- Still source-only; GitHub build and Samsung phone QA remain required.
+
+MOBILE BOOK READER CANDIDATE v1.2 (2026-10-25)
+- Added Amharic previous/next page controls, a page counter, and horizontal swipe navigation for narrow phone screens.
+- Lesson content is grouped into navigation pages at runtime; the source lesson HTML is preserved.
+- Wide screens continue to show flowing content, retaining the existing wide-landscape two-column styling.
+- Backup: BACKUPS/index-before-mobile-book-reader-2026-10-25.html
+- All three inline JavaScript blocks in the main HTML passed Node.js syntax checks.
+- Not yet built or tested on the Samsung device. Check the layout and all existing features before release.
+
+
+APP REQUIREMENTS CANDIDATE v1.3 (2026-10-25)
+- Added local learning progress: learners can mark a unit complete and the app stores the main quiz's latest score per grade/unit in localStorage on that device.
+- Added a visible per-grade progress summary and last quiz score beside the selected unit.
+- This data is local-only; there is no cloud account/sync or teacher/admin dashboard.
+- Added APP_REQUIREMENTS_AUDIT_AMHARIC.txt listing current, partial, and missing app requirements.
+- Version bumped to 1.0.2 / versionCode 3; service worker cache name updated.
+- This is still source-only and not built or tested on the owner's phone.
+
+
+REQUIREMENTS BLUEPRINT v1.4 (2026-10-25)
+- Added NEXT_PHASE_REQUIREMENTS_AMHARIC_v1.4.txt for selective learner-language translation, secure admin, page-by-page content management, Live Center hand raising/question queue, and finance/utility controls.
+- Added ADMIN_SECURITY_CHECKLIST_EN.txt for backend authorization and security acceptance checks.
+- These are requirements/specifications only; no claim that admin backend, shared Live Center, publishing, or financial controls are implemented.
+- Grade 9–12 lesson content remains unchanged. This is source-only, not an APK.
+
+
+MULTILINGUAL + NOTEBOOK STYLE CANDIDATE v1.5 (2026-10-25)
+- Added translation-language choices for Arabic, Simplified/Traditional Chinese, Russian, Spanish, Swahili, and a wider list of Ethiopian languages.
+- Added supported online redirect codes for Arabic, both Chinese variants, Russian, Spanish, and Swahili. This opens an external translation service; it is not an embedded/offline translation engine.
+- Ethiopian language options without verified translation routes are shown as choices, but the app must clearly report that translation support is not yet confirmed for them. Reviewed offline packs currently remain Amharic-focused.
+- Enhanced the lesson pages with notebook-paper lines, colorful handwritten-style notes/solutions, stronger headings, and an open-book visual treatment. Mobile page navigation remains previous/next/swipe; wide landscape retains a two-column spread.
+- Preserved a pre-change backup at BACKUPS/index-before-multilingual-notebook-v1.5.html.
+- Grade 9–12 lesson text was not intentionally edited in this change.
+- This remains source-only; run syntax/ZIP checks, build through GitHub Actions, then test the UI and translation behavior on the Samsung phone before installing.
+
+
+TRANSLATION PRIVACY CANDIDATE v1.6 (2026-10-25)
+- Persists selected translation language/mode and interface language locally.
+- Adds explicit consent before sending selected text to an external online translation service.
+- Bumps Android version to 1.0.4/versionCode 5 and service-worker cache key.
+- Inline JavaScript syntax and static assertions passed.
+- APK build, GitHub Actions, install compatibility, and Samsung phone QA remain pending.
+- Admin backend, shared Live Center queue, page publishing/version rollback, finance controls, and complete reviewed translation packs remain unimplemented; see IMPLEMENTATION_AND_TEST_REPORT_AMHARIC_v1.6.txt.
+
+
+V2.1 STAGE 1 — ISOLATED ANDROID DEVELOPMENT CONFIGURATION
+- The Android activity is locked to portrait for this phone-first development candidate.
+- Debug application ID suffix .v21 and version suffix -v2.1-dev allow the development APK to install beside the protected production package. Release application ID remains com.physicsbyazanaw.app.
+- Service-worker requests are routed through WebViewAssetLoader when the WebView feature is supported; external web links are delegated to external apps/browser.
+- Gradle project remains Android Gradle Plugin 8.10.1, Gradle 8.11.1 workflow target, compile/target SDK 36, minSdk 23, Java 17.
+- APK build and on-device runtime verification remain pending.
+
+V2.1 STAGE 2 — LOCAL LEARNING DATA BACKUP
+- Added My Learning Data & Privacy panel.
+- Backup includes local completion/quiz progress plus interface-language and translation preferences.
+- Restore validates the app/schema and basic data shape, asks for confirmation, and writes only the named local keys.
+- No cloud upload, account sync, or server storage is implemented.
+- Updated service-worker cache namespace and SOURCE_HASH.txt.
+- JavaScript syntax, mocked export/copy/restore, manifest XML, and ZIP integrity checks are reported separately; no APK or Samsung runtime test is claimed.
+
+V2.1 STAGE 3 — OFFLINE CACHE REFINEMENT
+- Added Grade 10 Unit 1 and Unit 2 lesson files to the service-worker pre-cache list.
+- Introduced the V2.1 Stage 3 shell cache namespace.
+- Restricted cache cleanup to designated V2.1 cache namespaces and the identified Stage 2 cache.
+- Refined cache lookup and made successful response cache writes part of the fetch event lifetime.
+- Confirmed all six pre-cache files exist.
+- Five Node.js mock service-worker simulation tests passed.
+- Active service-worker SHA-256: 184cd0b8ad94fa4af998a93056f6a8a77ac0e9791085e1412ce9ee5063553e37
+- Original Stage 2 and Stage 3 pre-refinement backups were hash-verified and preserved.
+- These are mock simulation and static checks, not Android runtime tests.
+- APK build, Samsung Android 12 installation, and real WebView offline verification remain pending.
+- Detailed report: V2.1_STAGE3_OFFLINE_CACHE_REPORT_EN.txt

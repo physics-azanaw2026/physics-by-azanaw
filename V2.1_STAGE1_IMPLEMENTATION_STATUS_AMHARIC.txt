@@ -1,0 +1,14 @@
+PHYSICS BY AZANAW / AZIE PHYSICS — V2.1 STAGE 1
+የAndroid መሠረታዊ ማዋቀሪያ
+
+- የV2.1 የሥራ ኮፒ ከV1.6 baseline ተለይቶ ተዘጋጅቷል።
+- Android activity በportrait orientation ተቆልፏል።
+- Debug applicationIdSuffix `.v21` እና versionNameSuffix `-v2.1-dev` ተጨምረዋል፤ ይህም የdevelopment APK ከቀድሞው package ጋር በተለየ package ID እንዲጫን ያስችላል።
+- Release application ID እንደเดิม `com.physicsbyazanaw.app` ይቆያል።
+- WebViewAssetLoader የlocal app assets ለማቅረብ ይጠቀማል። Service-worker requests ተመሳሳይ asset loader ይጠቀማሉ፣ ተዛማጅ WebView feature ሲደገፍ ብቻ።
+- External HTTP/HTTPS/mail/tel links ከapp ውጭ በbrowser/ተዛማጅ app ይከፈታሉ።
+- compileSdk/targetSdk 36፣ minSdk 23፣ Java 17፣ Android Gradle Plugin 8.10.1 እና workflow Gradle 8.11.1 ናቸው።
+
+ያልተከናወኑ ሙከራዎች
+- Gradle/APK build፣ Java compilation እና በSamsung ስልክ ላይ የruntime ሙከራ ገና አልተደረጉም።
+- ስለዚህ ይህ የdevelopment source ነው፣ የተረጋገጠ APK አይደለም።

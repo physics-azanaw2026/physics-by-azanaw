@@ -1,0 +1,44 @@
+PHYSICS BY AZANAW / AZIE PHYSICS
+የትግበራና የሙከራ ሪፖርት — Candidate v1.6
+ቀን: 2026-10-25
+
+ዓላማ
+የክፍል 9–12 የትምህርት ጽሑፍ ሳይቀየር በv1.5 ምንጭ ኮድ ላይ የሚቻሉ የቋንቋ ምርጫ/ግላዊነት ማሻሻያዎችን ማድረግ እና ሊፈተሹ የሚችሉትን መፈተሽ።
+
+በv1.6 የተተገበሩ ለውጦች
+1. የተማሪው የትርጉም ቋንቋና የትርጉም ሁኔታ (Offline/Online/Automatic) ምርጫ በዚያው መሣሪያ ላይ ይቀመጣል።
+2. የመነሻ በይነገጽ ቋንቋ (English/Amharic) ምርጫ በመሣሪያው ላይ ይቀመጣል። ይህ የትምህርቱን ዋና ጽሑፍ በራስ-ሰር አይተረጉምም።
+3. Online translation ከመከፈቱ በፊት የተመረጠው ጽሑፍ ወደ ውጫዊ አገልግሎት እንደሚላክ ግልጽ የፈቃድ ጥያቄ ይታያል። ተጠቃሚው ካልተስማማ ምንም ጽሑፍ አይላክም።
+4. የተመረጠው ቋንቋ በprototype ውስጥ የታወቀ የonline ኮድ ካልነበረው የውጫዊ ግንኙነት አይከፈትም፤ ግልጽ ማሳወቂያ ይታያል።
+5. Android versionName ወደ 1.0.4፣ versionCode ወደ 5 ተቀይሯል።
+6. Service-worker cache key ተቀይሯል። የቀድሞ HTML ምትኬ ተቀምጧል።
+7. የክፍል 9–12 የትምህርት ጽሑፍ በዚህ ለውጥ ላይ አልተቀየረም።
+
+የተፈጸሙ ሙከራዎች
+- የዋና HTML ፋይል ሶስቱ inline JavaScript ክፍሎች በNode.js syntax check አልፈዋል።
+- የቋንቋ ምርጫ ማስቀመጥ፣ online consent prompt፣ የቋንቋ ዝርዝር፣ የገጽ መቆጣጠሪያዎች፣ የእድገት ማስቀመጫ ምልክቶች፣ versionCode/versionName፣ cache key እና backup መኖራቸው በstatic checks ተረጋግጧል።
+- ZIP ፋይሉ በመጨረሻ ተፈትሾ መከፈቱና የፋይል ዝርዝሩ መኖሩ ይረጋገጣል።
+
+ያልተፈተሹ ነገሮች
+- በዚህ የሥራ አካባቢ Gradle/Android SDK build toolchain ስለሌለ የAPK ግንባታ አልተፈጸመም።
+- በGitHub Actions ላይ አልተገነባም፣ በSamsung Galaxy A02s ላይም አልተጫነም/አልተፈተሸም።
+- Online translation በእውነተኛ WebView/ስልክ ላይ የውጫዊ browser መክፈቻን መፈተሽ ይፈልጋል።
+- የእጅ ጽሑፍ/ደብተር አቀራረብ፣ swipe page navigation፣ Quiz፣ Formula Finder፣ Videos፣ Simulation/Graphs እና Airplane mode ሙሉ regression test ይፈልጋሉ።
+
+ገና የሚፈልጉ የbackend ስራዎች — በዚህ ስሪት አልተተገበሩም
+1. በእውነት የተጠበቀ Admin login, roles, server-side authorization, security rules, audit log.
+2. የገጽ-በ-ገጽ content editor, media management, draft/preview/publish, version history, rollback.
+3. የጋራ Live Center hand-raising/question queue እና የመምህር ቁጥጥር።
+4. የፋይናንስ የወጪ ማስጠንቀቂያዎች፣ server-side payment verification እና የተጠበቀ የሂሳብ ሪፖርት።
+5. ለአረብኛ፣ ቻይንኛ፣ ሩሲያኛና ሁሉም የኢትዮጵያ ቋንቋዎች የተገመገሙ offline translation packs።
+
+የቀጣይ የሙከራ ሂደት
+1. ይህን source ZIP እንደ backup ያስቀምጡ፤ የተጫነውን APK አይሰርዙ።
+2. በነባሩ GitHub repository ውስጥ በተለየ branch ላይ ይህን candidate ይገንቡ።
+3. GitHub Actions ስኬታማ ከሆነ ብቻ APK artifact ያውርዱ።
+4. ከመጫን በፊት package ID እና debug signing compatibility ያረጋግጡ።
+5. በSamsung ስልክ ላይ የQA ዝርዝሩን ይፈጽሙ።
+6. ሁሉም ሙከራዎች ካልተሳኩ ወደ ቀድሞው APK/ZIP ይመለሱ።
+
+የመጨረሻ ሁኔታ
+Candidate v1.6 የተሻሻለ ምንጭ ኮድ ነው፤ APK ወይም የመጨረሻ ልቀት አይደለም። በስልክ ላይ ሳይፈተሽ ዝማኔው ተጠናቋል አይባልም።

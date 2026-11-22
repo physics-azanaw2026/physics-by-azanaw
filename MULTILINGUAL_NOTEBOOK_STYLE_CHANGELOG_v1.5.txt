@@ -1,0 +1,17 @@
+PHYSICS BY AZANAW / AZIE PHYSICS
+Candidate v1.5 — Multilingual selector and notebook-style reading
+Date: 2026-10-25
+
+Changes in this candidate
+1. Added Arabic, Simplified Chinese, Traditional Chinese, Russian, Spanish, and Swahili to the selected-text translation choices.
+2. Expanded the Ethiopian language choice list (Amharic, Afaan Oromo, Tigrinya, Somali, Afar, Harari, Kambaata, Sidama, Wolaytta, Hadiyya, Silt'e, Gurage varieties, Kafa, Gamo, Gofa, Dawro, Gedeo, Konso, Bench, Gumuz, Nuer, Anywaa/Anuak, and Ge'ez).
+3. Enabled online redirect choices only for language codes currently configured in the prototype. This opens an external translation site; it does not mean translations are reviewed or generated inside the app.
+4. Kept offline translation claims honest: prepared offline translation content remains Amharic-focused. Other language options must show an unsupported/not-yet-reviewed state until language packs and QA exist.
+5. Enhanced the book pages with ruled-paper styling, brighter bold headings, handwriting-like note/solution styling, distinct question/solution/key-point colors, and an open-book effect on wide landscape screens.
+6. Created BACKUPS/index-before-multilingual-notebook-v1.5.html.
+
+Not complete yet
+- No complete offline translation pack exists for every listed language.
+- Online service quality, privacy, and availability are not guaranteed; online use should be explicit and optional.
+- Notebook appearance and touch page-turn behavior have not been tested on the owner's Samsung device.
+- This is source code, not an APK; build, install compatibility, and regression tests remain.

@@ -1,0 +1,23 @@
+PHYSICS BY AZANAW — CANDIDATE v1.6
+Date: 2026-10-25
+
+- Persists selected translation language and Offline/Online/Automatic mode on the device only.
+- Persists the English/Amharic interface selection on the device only.
+- Adds an explicit consent prompt before selected text is sent to the external online translation service.
+- If the user declines, the selected text is not sent.
+- Makes the online unsupported-language message clearer; language options do not imply a reviewed translation pack exists.
+- Bumps Android versionName to 1.0.4 and versionCode to 5.
+- Changes service-worker cache name so updated shell assets can be refreshed.
+- Keeps a backup of the pre-v1.6 main HTML.
+- No intended Grade 9–12 lesson text changes.
+
+Still not implemented because they require a trusted backend and real deployment/testing:
+- Secure admin authentication/authorization and audit log.
+- Shared Live Center hand queue and teacher moderation.
+- Page-by-page content publishing/version history/rollback.
+- Secure finance/cost dashboard and server-side payment verification.
+- Complete reviewed offline translation packs for all listed languages.
+
+Testing status:
+- Inline JavaScript syntax and static assertions passed in local checks.
+- APK build and Samsung device tests not run in this environment; do not call this a tested release.

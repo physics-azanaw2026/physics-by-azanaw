@@ -1,0 +1,2 @@
+SHA-256  dfbd1d770a3e39f1b525e56227f1f4b316f487fe868d005fbd421565961e699e
+FILE     android-app/app/src/main/assets/www/index.html

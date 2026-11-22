@@ -1,0 +1,19 @@
+ADMIN SECURITY IMPLEMENTATION CHECKLIST — PHYSICS BY AZANAW
+
+Before coding a live admin dashboard:
+[ ] Confirm Firebase project and current billing tier; do not enable paid services without owner's approval.
+[ ] Keep app ID and current repository; make branch and backup before changes.
+[ ] Define roles: owner/admin, teacher/editor, reviewer, learner. Deny by default.
+[ ] Use Firebase Authentication; never use a hard-coded password or a hidden frontend route as security.
+[ ] Enforce authorization in backend/security rules, not only in UI.
+[ ] Keep service-account keys and secrets out of app assets, ZIP, and GitHub.
+[ ] Restrict Firestore/Storage access to minimum required roles and documents.
+[ ] Add audit events for content edits, publishing, role changes, and sensitive actions.
+[ ] Draft -> preview -> approve -> publish workflow; version history and rollback.
+[ ] Add rate limits, session expiry, recovery procedures, backup/restore, and abuse monitoring.
+[ ] Review rules with Firebase Emulator/security tests before production.
+[ ] Test unauthenticated access, learner access, teacher access, owner access, and revoked access.
+[ ] Review student privacy, consent, retention, and deletion requirements.
+[ ] Estimate ongoing costs and configure budget/usage alerts where available.
+
+Do not mark admin as complete until backend authorization and negative security tests pass.

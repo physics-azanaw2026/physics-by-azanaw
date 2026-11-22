@@ -1,0 +1,13 @@
+Physics by Azanaw — responsive open-book review candidate v1
+Date: 2026-10-23
+
+Changes made to this candidate copy only:
+1. Added responsive paper/book styling for the dynamic lesson-detail reading area.
+2. Blue handwritten-style note treatment, green solution treatment, and gray key-point treatment are emphasized consistently.
+3. On narrow phone screens, lessons remain a single readable column.
+4. On wide landscape screens (>=900 CSS px), lesson details flow into two columns with a central gutter and break-avoidance rules for lesson cards/figures.
+5. Changed Android activity orientation from portrait-only to unspecified so Android can rotate when device settings permit.
+6. Updated stale HTML description metadata.
+7. Preserved pre-change HTML and manifest under BACKUPS/.
+
+Not yet verified: visual rendering in Chrome/WebView, screen rotation on Samsung Galaxy A02s, accessibility, all unit navigation, and APK build/install. CSS columns are a first review implementation; if any headings/cards split poorly, refine after device testing. This is NOT a release APK and must not replace the installed app until build and phone tests pass.

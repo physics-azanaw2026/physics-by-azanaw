@@ -1,0 +1,15 @@
+Physics by Azanaw — App Requirements Update v1.3
+Date: 2026-10-25
+
+Changes in isolated source candidate only:
+1. Added device-local unit completion checkboxes/actions.
+2. Added per-grade completed-unit count and progress bar.
+3. Saved the latest main quiz score per grade/unit locally.
+4. Added an Amharic audit of existing and missing app requirements.
+5. Bumped Android versionName to 1.0.2 / versionCode 3 and changed the service-worker cache key.
+6. Added a pre-change HTML backup in BACKUPS/.
+
+Limitations:
+- Progress does not sync across devices or accounts.
+- Admin dashboard, live classroom/Google Meet schedule, moderation/appeals, low-data downloads and full offline lesson translation are not implemented.
+- This is source, not APK. Build, install compatibility and Samsung device QA remain pending.

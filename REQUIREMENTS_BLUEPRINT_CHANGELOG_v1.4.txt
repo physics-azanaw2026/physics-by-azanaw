@@ -1,0 +1,11 @@
+Physics by Azanaw — Requirements Blueprint v1.4
+Date: 2026-10-25
+
+This package adds the owner's latest requirements as a documented implementation blueprint:
+- Selective translation of a chosen word, sentence, paragraph, question, or topic into the learner's preferred language.
+- Secure admin dashboard with backend-enforced roles, audit logs, draft/preview/publish, version history, and rollback.
+- Live Center with Google Meet scheduling, Raise Hand/Lower Hand, teacher-managed queue, and question status.
+- Page-by-page editing of lesson content, videos, images, and simulations.
+- Financial security, usage/cost monitoring, backups, and usefulness metrics.
+
+IMPORTANT: These features are specified, not yet implemented as complete working services. Admin, shared live queue, secure publishing, and finance controls require backend work and tests. The Grade 9–12 lesson content and current app source are unchanged in this blueprint package. This is not an APK.
