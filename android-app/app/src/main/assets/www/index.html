@@ -1641,7 +1641,7 @@ function grade9Unit3HTML(){
 function grade9Unit4HTML(){
  // Render the already-embedded detailed Unit 4 section, including its visual learning board.
  // Keep the former renderer below as a fallback if the saved section is unavailable.
- if(originalUnit4HTML && originalUnit4HTML.indexOf("u4-visual-board")!==-1){ return originalUnit4HTML; }
+ if(typeof originalUnit4HTML !== "undefined" && originalUnit4HTML && originalUnit4HTML.indexOf("u4-visual-board")!==-1){ return originalUnit4HTML; }
  return `
  <h3>Grade 9 — Unit 4: Force, Work, Energy and Power</h3>
  <p><b>Unit overview:</b> This unit explains how forces affect motion, how work transfers energy, how energy changes form, and how power describes the rate of energy transfer. Connect every idea to daily life, familiar tools, transport, farming, construction and safe classroom investigations.</p>
